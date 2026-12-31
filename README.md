@@ -1,5 +1,47 @@
-# Lumen для Windows
+<p align="center">
+  <img src="media/lumen.jpg" width="100%" alt="Lumen — VPN-клиент для Windows и Android">
+</p>
 
-[Установщики для Windows x64 и сведения о версиях](https://github.com/XDESEC/lumen-releases/releases)
+<p align="center">
+  <a href="https://github.com/XDESEC/lumen-releases/releases/download/v0.19.34/Lumen-0.19.34-win-x64-setup.exe"><img src="media/windows.png" width="43%" alt="Скачать Lumen для Windows x64, EXE"></a>
+  &nbsp;
+  <a href="https://github.com/XDESEC/lumen-releases/releases/download/v0.19.34/Lumen-0.19.34-android.apk"><img src="media/android.png" width="43%" alt="Скачать Lumen для Android 9 и новее, APK"></a>
+</p>
 
-В этом репозитории публикуются только установщики. Для подключения нужна своя подписка или конфигурация сервера.
+<p align="center">
+  <a href="https://github.com/XDESEC/lumen-releases/releases/latest"><b>Последний выпуск</b></a> &nbsp; · &nbsp;
+  <a href="https://github.com/XDESEC/lumen-releases/releases/download/v0.19.34/Lumen-Showcase.mp4">Смотреть видео · 28 с</a> &nbsp; · &nbsp;
+  <a href="https://github.com/XDESEC/lumen-releases/releases">Все версии</a>
+</p>
+
+## Первое подключение
+
+1. Установите Lumen. Для Android 9 и новее нужен 64-разрядный процессор ARM64 или x86‑64.
+2. Добавьте ссылку на подписку или импортируйте конфигурацию своего сервера. В приложение не входят серверы или подписки.
+3. На главной нажмите **Пинг**, выберите сервер и запустите VPN. При первом подключении подтвердите системный запрос.
+
+## Четыре оформления
+
+**Атлас** показывает маршрут на карте, **Узлы** — сервер под нагрузкой. В **Друзьях** за подключением следит красная панда, а в **Классике** в центре экрана остаётся кнопка питания.
+
+[![Атлас, Узлы, Друзья и Классика. Открыть ролик о Lumen](media/styles.webp)](https://github.com/XDESEC/lumen-releases/releases/download/v0.19.34/Lumen-Showcase.mp4)
+
+## Возможности
+
+| | |
+| --- | --- |
+| **Серверы** | Измеряйте задержку всей подписки или отдельного сервера. Ищите по стране, протоколу и тегам. |
+| **Маршрутизация** | Выберите приложения для VPN и прямого доступа. Настройте DNS, GeoIP и GeoSite. |
+| **Windows** | Переключайтесь между TUN и системным прокси. Управляйте подключением из трея. |
+| **Android** | Подключайтесь через виджет. Следите за сервером и скоростью в уведомлении. |
+
+<details>
+<summary><b>Обновление и проверка файлов</b></summary>
+
+Откройте настройки обновлений Lumen или скачайте файл для своей платформы в [последнем выпуске](https://github.com/XDESEC/lumen-releases/releases/latest). Для обновления Android установите APK поверх текущей версии с той же подписью.
+
+С версии 0.19.34 установщик Windows и APK выходят вместе. Отдельный выпуск Android 0.19.34 нужен старым клиентам для перехода. Оба APK идентичны.
+
+Чтобы проверить скачанный файл, сравните его SHA-256 с `SHA256SUMS.txt` в выпуске. В PowerShell используйте `Get-FileHash` с путём к файлу.
+
+</details>
