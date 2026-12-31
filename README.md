@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/XDESEC/lumen-releases/releases/download/v0.19.34/Lumen-0.19.34-win-x64-setup.exe"><img src="media/windows.png" width="43%" alt="Скачать Lumen для Windows x64, EXE"></a>
+  <a href="https://github.com/XDESEC/lumen-releases/releases/download/v0.19.39/Lumen-0.19.39-win-x64-setup.exe"><img src="media/windows.png" width="43%" alt="Скачать Lumen для Windows x64, EXE"></a>
   &nbsp;
-  <a href="https://github.com/XDESEC/lumen-releases/releases/download/android-v0.19.38/Lumen-0.19.38-android.apk"><img src="media/android.png" width="43%" alt="Скачать Lumen для Android 9 и новее, APK"></a>
+  <a href="https://github.com/XDESEC/lumen-releases/releases/download/v0.19.39/Lumen-0.19.39-android.apk"><img src="media/android.png" width="43%" alt="Скачать Lumen для Android 9 и новее, APK"></a>
 </p>
 
 <p align="center">
@@ -42,7 +42,7 @@
 
 Откройте настройки обновлений Lumen или скачайте файл для своей платформы в [последнем выпуске](https://github.com/XDESEC/lumen-releases/releases/latest). Для обновления Android установите APK поверх текущей версии с той же подписью.
 
-В [выпуске Android 0.19.38](https://github.com/XDESEC/lumen-releases/releases/tag/android-v0.19.38) обновили главный экран «Узлы». Для Windows актуальна [версия 0.19.34](https://github.com/XDESEC/lumen-releases/releases/tag/v0.19.34). Lumen автоматически выбирает обновления для вашей платформы.
+В [общем выпуске 0.19.39](https://github.com/XDESEC/lumen-releases/releases/tag/v0.19.39) доступны установщик Windows и APK Android. Lumen выбирает файл для вашей платформы.
 
 Чтобы проверить скачанный файл, сравните его SHA-256 с `SHA256SUMS.txt` в выпуске. В PowerShell используйте `Get-FileHash` с путём к файлу.
 
