@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/XDESEC/lumen-releases/releases/latest"><b>Последний выпуск</b></a> &nbsp; · &nbsp;
-  <a href="https://github.com/XDESEC/lumen-releases/releases/download/v0.19.34/Lumen-Showcase.mp4">Смотреть видео · 28 с</a> &nbsp; · &nbsp;
+  <a href="https://github.com/XDESEC/lumen-releases/releases/download/v0.19.34/Lumen-Nodes.mp4">Смотреть видео · 27 с · 60 кадров/с</a> &nbsp; · &nbsp;
   <a href="https://github.com/XDESEC/lumen-releases/releases">Все версии</a>
 </p>
 
@@ -20,11 +20,13 @@
 2. Добавьте ссылку на подписку или импортируйте конфигурацию своего сервера. В приложение не входят серверы или подписки.
 3. На главной нажмите **Пинг**, выберите сервер и запустите VPN. При первом подключении подтвердите системный запрос.
 
-## Четыре оформления
+## Lumen в действии
 
-**Атлас** показывает маршрут на карте, **Узлы** — сервер под нагрузкой. В **Друзьях** за подключением следит красная панда, а в **Классике** в центре экрана остаётся кнопка питания.
+[![Анимация «Узлы» — сервер нагревается при росте трафика. Открыть ролик о Lumen](media/nodes.webp)](https://github.com/XDESEC/lumen-releases/releases/download/v0.19.34/Lumen-Nodes.mp4)
 
-[![Атлас, Узлы, Друзья и Классика. Открыть ролик о Lumen](media/styles.webp)](https://github.com/XDESEC/lumen-releases/releases/download/v0.19.34/Lumen-Showcase.mp4)
+[**▶ От выбора сервера до подключения к VPN**](https://github.com/XDESEC/lumen-releases/releases/download/v0.19.34/Lumen-Nodes.mp4) · 27 с · Full HD · 60 кадров/с
+
+В «Узлах» сервер нагревается, когда растёт скорость передачи данных. Посмотрите и [другие оформления](https://github.com/XDESEC/lumen-releases/releases/download/v0.19.34/Lumen-Showcase.mp4) — «Атлас», «Друзья» и «Классика».
 
 ## Возможности
 
