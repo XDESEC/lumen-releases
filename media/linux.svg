@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="152" viewBox="0 0 690 152" role="img" aria-label="Linux x64 · DEB">
+  <rect x="2" y="2" width="686" height="148" rx="32" fill="#222529"/>
+  <g fill="none" stroke="#c3f56a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="48" y="45" width="76" height="62" rx="9"/>
+    <path d="M66 64l12 12-12 12m24 0h15M603 52v42m-18-17 18 18 18-18m-39 33h42"/>
+  </g>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="166" y="76" fill="#f7f8f6" font-size="46" font-weight="800" letter-spacing="-1.8">Linux</text>
+    <text x="168" y="114" fill="#c6cacf" font-size="24" font-weight="600">x64<tspan x="221">·</tspan><tspan x="251">DEB</tspan></text>
+  </g>
+</svg>
