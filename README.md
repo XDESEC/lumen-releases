@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/XDESEC/lumen-releases/releases/latest"><b>Последний выпуск</b></a> &nbsp; · &nbsp;
-  <a href="https://github.com/XDESEC/lumen-releases/releases/download/v0.19.34/Lumen-Nodes.mp4">Смотреть видео · 27 с · 60 кадров/с</a> &nbsp; · &nbsp;
+  <a href="https://github.com/XDESEC/lumen-releases/releases/download/v0.19.34/Lumen-Nodes-Music.mp4">Смотреть с музыкой · 27 с · 60 кадров/с</a> &nbsp; · &nbsp;
   <a href="https://github.com/XDESEC/lumen-releases/releases">Все версии</a>
 </p>
 
@@ -22,9 +22,9 @@
 
 ## Lumen в действии
 
-[![Анимация «Узлы» — сервер нагревается при росте трафика. Открыть ролик о Lumen](media/nodes.webp)](https://github.com/XDESEC/lumen-releases/releases/download/v0.19.34/Lumen-Nodes.mp4)
+[![Анимация «Узлы» — сервер нагревается при росте трафика. Открыть ролик о Lumen](media/nodes-hq.webp)](https://github.com/XDESEC/lumen-releases/releases/download/v0.19.34/Lumen-Nodes-Music.mp4)
 
-[**▶ От выбора сервера до подключения к VPN**](https://github.com/XDESEC/lumen-releases/releases/download/v0.19.34/Lumen-Nodes.mp4) · 27 с · Full HD · 60 кадров/с
+[**▶ От выбора сервера до подключения к VPN**](https://github.com/XDESEC/lumen-releases/releases/download/v0.19.34/Lumen-Nodes-Music.mp4) · 27 с · Full HD · 60 кадров/с · [Без музыки](https://github.com/XDESEC/lumen-releases/releases/download/v0.19.34/Lumen-Nodes.mp4)
 
 В «Узлах» сервер нагревается, когда растёт скорость передачи данных. Посмотрите и [другие оформления](https://github.com/XDESEC/lumen-releases/releases/download/v0.19.34/Lumen-Showcase.mp4) — «Атлас», «Друзья» и «Классика».
 
