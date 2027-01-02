@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/XDESEC/lumen-releases/releases/download/v0.19.44/Lumen-0.19.44-win-x64-setup.exe"><img src="media/windows.png" width="31%" alt="Скачать Lumen для Windows x64, EXE"></a>
+  <a href="https://github.com/XDESEC/lumen-releases/releases/download/v0.19.45/Lumen-0.19.45-win-x64-setup.exe"><img src="media/windows.png" width="31%" alt="Скачать Lumen для Windows x64, EXE"></a>
   &nbsp;
-  <a href="https://github.com/XDESEC/lumen-releases/releases/download/v0.19.44/Lumen-0.19.44-android.apk"><img src="media/android.png" width="31%" alt="Скачать Lumen для Android 9 и новее, APK"></a>
+  <a href="https://github.com/XDESEC/lumen-releases/releases/download/v0.19.45/Lumen-0.19.45-android.apk"><img src="media/android.png" width="31%" alt="Скачать Lumen для Android 9 и новее, APK"></a>
   &nbsp;
-  <a href="https://github.com/XDESEC/lumen-releases/releases/download/v0.19.44/Lumen-0.19.44-linux-amd64.deb"><img src="media/linux.svg" width="31%" alt="Скачать Lumen для Ubuntu 24.04 x64, DEB"></a>
+  <a href="https://github.com/XDESEC/lumen-releases/releases/download/v0.19.45/Lumen-0.19.45-linux-amd64.deb"><img src="media/linux.svg" width="31%" alt="Скачать Lumen для Ubuntu 24.04 x64, DEB"></a>
 </p>
 
 <p align="center">
@@ -16,9 +16,21 @@
   <a href="https://github.com/XDESEC/lumen-releases/releases">Все версии</a>
 </p>
 
+## Linux x86-64
+
+| Система | Скачать |
+| --- | --- |
+| Ubuntu 24.04 и совместимые системы | [DEB](https://github.com/XDESEC/lumen-releases/releases/download/v0.19.45/Lumen-0.19.45-linux-amd64.deb) |
+| Fedora и совместимые системы | [RPM](https://github.com/XDESEC/lumen-releases/releases/download/v0.19.45/Lumen-0.19.45-linux-x86_64.rpm) |
+| Arch Linux и производные | [PKG.TAR.ZST](https://github.com/XDESEC/lumen-releases/releases/download/v0.19.45/Lumen-0.19.45-linux-x86_64.pkg.tar.zst) |
+| Переносная версия | [AppImage](https://github.com/XDESEC/lumen-releases/releases/download/v0.19.45/Lumen-0.19.45-linux-x86_64.AppImage) |
+| Переносная версия без FUSE | [TAR.XZ](https://github.com/XDESEC/lumen-releases/releases/download/v0.19.45/Lumen-0.19.45-linux-x86_64.tar.xz) |
+
+Выберите один формат. Для TUN удобнее системный пакет. В переносных сборках компонент TUN устанавливается отдельно. Требуется glibc 2.34 или новее.
+
 ## Первое подключение
 
-1. Установите Lumen. Для Ubuntu 24.04 x64 выполните в папке загрузок `sudo apt install ./Lumen-0.19.44-linux-amd64.deb`. Для Android 9 и новее нужен 64-разрядный процессор ARM64 или x86‑64.
+1. Установите Lumen. Для Ubuntu 24.04 x64 выполните в папке загрузок `sudo apt install ./Lumen-0.19.45-linux-amd64.deb`. Для Android 9 и новее нужен 64-разрядный процессор ARM64 или x86‑64.
 2. Добавьте ссылку на подписку или импортируйте конфигурацию своего сервера. В приложение не входят серверы или подписки.
 3. На главной нажмите **Пинг**, выберите сервер и запустите VPN. При первом подключении подтвердите системный запрос.
 
@@ -46,7 +58,7 @@
 
 Откройте настройки обновлений Lumen или скачайте файл для своей платформы в [последнем выпуске](https://github.com/XDESEC/lumen-releases/releases/latest). Для обновления Android установите APK поверх текущей версии с той же подписью.
 
-В [общем выпуске 0.19.44](https://github.com/XDESEC/lumen-releases/releases/tag/v0.19.44) доступны установщик Windows, APK Android и пакет DEB для Ubuntu. Lumen выбирает файл для вашей платформы.
+В [общем выпуске 0.19.45](https://github.com/XDESEC/lumen-releases/releases/tag/v0.19.45) доступны установщик Windows, APK Android и пять форматов для Linux x86-64. Lumen выбирает файл для вашей платформы.
 
 Чтобы проверить скачанный файл, сравните его SHA-256 с `SHA256SUMS.txt` в выпуске. В PowerShell используйте `Get-FileHash` с путём к файлу.
 
